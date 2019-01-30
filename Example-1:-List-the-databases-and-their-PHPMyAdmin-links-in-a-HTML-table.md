@@ -27,3 +27,6 @@ echo "</table>";
 $vistapanelapi->Logout(); // logout
 ?>
 ```
+
+# Result:
+![Result](https://clients.cool/XID.png)
