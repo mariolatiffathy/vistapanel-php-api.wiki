@@ -14,12 +14,14 @@ echo "<table border='1'>
 <th>DB name</th>
 <th>Login to PhpMyAdmin</th>
 </tr>";
-foreach( $databases_array as $db ) {
+foreach( $databases_array as $db => $key ) {
     echo "<tr>";
     echo "<td>" . $db . "</td>";
     echo "<td>" . '<a href="' . $vistapanelapi->getPhpmyadminLink($db) . '">Login Now</a>' . "</td>";
     echo "</tr>";
 }
 echo "</table>";
+
+$vistapanelapi->Logout(); // logout
 ?>
 ```
