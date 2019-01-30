@@ -1,5 +1,7 @@
 ```php
 <?php
+include("vistapanelapi.php"); // Include the library.
+
 $VISTAPANEL_USERNAME = "the username here.";
 $VISTAPANEL_PASSWORD = "the password here.";
 
