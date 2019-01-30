@@ -8,7 +8,7 @@ $vistapanelapi = new vistapanelApi; // Initalize new library session.
 $vistapanelapi->cpanel_url = "http://cpanel.byethost.com"; // Set the URL of our VistaPanel. (WITHOUT THE SLASH AT THE END)
 $vistapanelapi->Login($VISTAPANEL_USERNAME, $VISTAPANEL_PASSWORD); // Login.
 
-// List the MySQL databases and their PhpMyAdmin links in a HTML table
+// List the e-mail accounts in a HTML table
 $emailaccounts_array = $vistapanelapi->listEmailAccounts();
 echo "<table border='1'>
 <tr>
